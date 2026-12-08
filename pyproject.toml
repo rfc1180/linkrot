@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkrot"
+version = "0.1.0"
+description = "Fast concurrent dead-link checker for Markdown files, READMEs, and docs directories"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "rfc1180", email = "249310609+rfc1180@users.noreply.github.com"},
+]
+keywords = ["markdown", "links", "dead-links", "docs", "ci", "linter", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+linkrot = "linkrot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
